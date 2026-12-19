@@ -1,0 +1,60 @@
+/* GLOBAL RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* WEBSITE BODY */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #eef2ff, #f5f3ff, #e0f2fe);
+  color: #1e293b;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+/* INPUT PLACEHOLDER */
+input::placeholder {
+  color: #94a3b8;
+}
+
+/* BUTTON */
+button {
+  font-family: inherit;
+}
+
+/* SELECTION COLOR */
+::selection {
+  background: #6366f1;
+  color: white;
+}
+
+/* SCROLLBAR */
+::-webkit-scrollbar {
+  width: 9px;
+}
+
+::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#2563eb, #7c3aed);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #4338ca;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+  body {
+    font-size: 14px;
+  }
+}
